@@ -18,7 +18,7 @@ Drafts 56 on macOS 27.3 supports Apple's Foundation Models: the built-in Chat Co
 
 ## Todoist
 
-- [ ] Send to Todoist action, replacing the old OmniFocus Add (`Scripts/OmniFocus/omniFocusAdd.js` in git history), which sent each non-blank line of the draft as a task in OmniFocus Transport Text syntax, through a Keyboard Maestro macro on Mac and a Shortcut on iOS. Same idea here: each non-blank line becomes a task, using Todoist's quick add syntax (dates, `#project`, `@label`, `p1` to `p4`). Compare Drafts' built-in Todoist action step with a script on the Todoist API (token in a `Credential`), and decide what happens to the draft afterward (archive?).
+- [ ] Send to Todoist action, replacing the old OmniFocus Add (`Scripts/OmniFocus/omniFocusAdd.js` in git history), which sent each non-blank line of the draft as a task in OmniFocus Transport Text syntax, through a Keyboard Maestro macro on Mac and a Shortcut on iOS. Same idea here: each non-blank line becomes a task, using Todoist's quick add syntax (dates, `#project`, `@label`, `p1` to `p4`). Send directly from Drafts on every device, with no Keyboard Maestro or Shortcuts in between. Compare Drafts' built-in Todoist action step with a script on the Todoist API (token in a `Credential`), and decide what happens to the draft afterward (archive?).
 
 ## Email
 
