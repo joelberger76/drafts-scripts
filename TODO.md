@@ -16,6 +16,10 @@ Drafts 56 on macOS 27.3 supports Apple's Foundation Models: the built-in Chat Co
 
 - [ ] On-device AI chat action: open the built-in Chat Console in on-device mode (decided over a scripted `ModelSession` chat). Avoid the Claude modes: they need a metered Anthropic API key. On-device is free and unlimited; Private Cloud Compute is free within Apple's daily limits.
 
+## Todoist
+
+- [ ] Send to Todoist action, replacing the old OmniFocus Add (`Scripts/OmniFocus/omniFocusAdd.js` in git history), which sent each non-blank line of the draft as a task in OmniFocus Transport Text syntax, through a Keyboard Maestro macro on Mac and a Shortcut on iOS. Same idea here: each non-blank line becomes a task, using Todoist's quick add syntax (dates, `#project`, `@label`, `p1` to `p4`). Compare Drafts' built-in Todoist action step with a script on the Todoist API (token in a `Credential`), and decide what happens to the draft afterward (archive?).
+
 ## Email
 
 Decided: send through Fastmail's JMAP API from Joel's own address, in the background. Work mail is O365 and can't be reached from Joel's devices, so composing in Outlook isn't an option, and a real Fastmail sender is less likely to be filtered than Drafts' mail service.

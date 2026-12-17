@@ -40,6 +40,7 @@ Every commit message starts with a bracketed scope: the script or action name fo
 - Writing style
    - Don't use em dashes in any written copy (code comments, commit messages, etc.). Use a comma, period, or restructure the sentence instead.
 - Version Control
+   - Work on `master` only. Don't create branches in this repo.
    - Only commit to the repo when asked.
    - When committing, include untracked files.
    - When committing, if there are unstaged changes predating your session, please include them.
