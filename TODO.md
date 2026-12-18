@@ -16,16 +16,17 @@ Drafts 56 on macOS 27.3 supports Apple's Foundation Models: the built-in Chat Co
 
 - [ ] On-device AI chat action: open the built-in Chat Console in on-device mode (decided over a scripted `ModelSession` chat). Avoid the Claude modes: they need a metered Anthropic API key. On-device is free and unlimited; Private Cloud Compute is free within Apple's daily limits.
 
-## Todoist
-
-- [ ] Send to Todoist action, replacing the old OmniFocus Add (`Scripts/OmniFocus/omniFocusAdd.js` in git history), which sent each non-blank line of the draft as a task in OmniFocus Transport Text syntax, through a Keyboard Maestro macro on Mac and a Shortcut on iOS. Same idea here: each non-blank line becomes a task, using Todoist's quick add syntax (dates, `#project`, `@label`, `p1` to `p4`). Send directly from Drafts on every device, with no Keyboard Maestro or Shortcuts in between. Compare Drafts' built-in Todoist action step with a script on the Todoist API (token in a `Credential`), and decide what happens to the draft afterward (archive?).
-
 ## Email
 
 Decided: send through Fastmail's JMAP API from Joel's own address, in the background. Work mail is O365 and can't be reached from Joel's devices, so composing in Outlook isn't an option, and a real Fastmail sender is less likely to be filtered than Drafts' mail service.
 
+- [ ] In Drafts, move the email action into the Dispatch group and change its Script step to `require("Dispatch/emailMarkdownAsHTML.js");`. It's broken until then, since the deploy removed the old `Messaging` folder.
 - [ ] Shared Fastmail JMAP library (e.g. `Scripts/Library/fastmail.js`): API token, from address, and home/work addresses stored in a `Credential`; look up the account, identity, and Drafts/Sent mailboxes; create the email and submit it with `EmailSubmission/set`, filing the sent copy in Sent.
-- [ ] Rework `emailMarkdownAsHTML.js` on the library: Home / Work / Other recipient (Other prompts for an address), first line as subject with leading `#`s stripped, Markdown rendered to HTML with a plain-text part too. Drop the Spark fallback. This also covers emailing work notes to myself, so no separate action. The Home address has changed: the old "Home Email" credential needs re-entering in Drafts, and the address stays out of the repo.
+- [ ] Rework `Dispatch/emailMarkdownAsHTML.js` on the library: Home / Work / Other recipient (Other prompts for an address), first line as subject with leading `#`s stripped, Markdown rendered to HTML with a plain-text part too. Drop the Spark fallback. This also covers emailing work notes to myself, so no separate action. The Home address has changed: the old "Home Email" credential needs re-entering in Drafts, and the address stays out of the repo.
+
+## Obsidian
+
+- [ ] Maybe: an action to save a draft to Obsidian, replacing the old `Scripts/Productivity/saveToObsidian.js` (in git history).
 
 ## Repo
 

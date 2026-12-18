@@ -31,6 +31,8 @@ Folders under `Scripts/` roughly mirror Drafts action groups. `KB-*` folders hol
 
 Each script starts with a `// Title` comment naming the action it belongs to.
 
+When creating a new action, ask which action group it belongs to before choosing its script's folder. Code shared by several scripts goes in `Scripts/Library/`.
+
 ## Commit conventions
 
 Every commit message starts with a bracketed scope: the script or action name for changes to one script (e.g. `[editDraft] Add GPT-4 Turbo support`), or `[Repo]` for deploy tooling (`bin/`, `.nova/`), CLAUDE.md, and repo-wide changes.
